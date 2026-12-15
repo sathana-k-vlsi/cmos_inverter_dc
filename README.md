@@ -1,6 +1,6 @@
 # cmos_inverter_dc
-## REG NUM :
-## NAME :
+## REG NUM : 212226370005
+## NAME : SATHANA K
 ## EXPERIMENT 2.b Design CMOS inverter and Perform DC and OP analysis.
 
 ## Aim: To Design CMOS inverter and Perform DC and OP analysis.
@@ -55,6 +55,7 @@ To be plotted–Select on Schematic in the simulation window.
 Follow the prompt at the bottom of the schematic window, Click on output net Vout, input net Vin of the Inverter.
 
 ## Waveform:
+<img width="1600" height="1200" alt="image" src="https://github.com/user-attachments/assets/d0fc6f08-91c3-47cd-9749-67eddd73045c" />
 
 
 ## RESULT:
